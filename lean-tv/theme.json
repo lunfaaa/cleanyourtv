@@ -1,0 +1,43 @@
+{
+  "columns": 7,
+  "rows_below_dock": 0,
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 30,
+  "wallpaper_order": "shuffle",
+  "wallpaper_captions": false,
+  "wallpaper_true_color": true,
+  "wallpaper_dim": 30,
+  "background_color": "#101520",
+  "dock_row": true,
+  "dock_glass": true,
+  "dock_band": true,
+  "dock_opacity": 40,
+  "dock_even_padding": true,
+  "dock_title": false,
+  "glass_style": "glass",
+  "ambient_glow": false,
+  "cinematic_home": false,
+  "header_white": true,
+  "show_greeting": false,
+  "icon_only_buttons": true,
+  "animations": true,
+  "advanced_effects": false,
+  "app_library": true,
+  "library_button": true,
+  "show_library_pill": false,
+  "library_ok_opens": true,
+  "fill_dock": false,
+  "live_tv_package": "com.tcl.tv",
+  "dock_apps": [
+    "com.plexapp.android",
+    "com.wbd.stream",
+    "com.disney.disneyplus",
+    "com.google.android.youtube.tv",
+    "com.netflix.ninja",
+    "ar.com.flow.androidtv"
+  ],
+  "app_labels": [
+    "com.wbd.stream=HBO Max",
+    "ar.com.flow.androidtv=Flow"
+  ]
+}
